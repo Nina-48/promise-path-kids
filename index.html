@@ -14,16 +14,12 @@
       <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 30a16 16 0 0 1 32 0" fill="none" stroke="#e8584b" stroke-width="4"/><path d="M9 30a11 11 0 0 1 22 0" fill="none" stroke="#f5d547" stroke-width="4"/><path d="M14 30a6 6 0 0 1 12 0" fill="none" stroke="#4aa3df" stroke-width="4"/><path d="M6 36c8-4 20-4 28 0" fill="none" stroke="#4f7a2a" stroke-width="3" stroke-linecap="round"/></svg>
       Promise Path Kids
     </a>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="bEn" type="button">English</button><button id="bNl" type="button">Nederlands</button>
-    </div>
   </header>
 
-  <!-- ENGLISH -->
   <main id="en">
     <div class="hero">
       <h1>Bible adventures children can play</h1>
-      <p>Short, colourful puzzle games that bring real Bible stories to life for children aged 7 to 11. In English and Dutch.</p>
+      <p>Short, colourful puzzle games that bring real Bible stories to life for children aged 7 to 11. The games can be played in English and Dutch.</p>
       <div class="rainbow"></div>
     </div>
 
@@ -57,56 +53,10 @@
     <div class="note"><strong>Coming soon to Google Play.</strong> More Bible adventures are on the way. Questions or ideas? Email <a href="mailto:promisepathkidsgames@gmail.com">promisepathkidsgames@gmail.com</a>.</div>
   </main>
 
-  <!-- NEDERLANDS -->
-  <main id="nl" hidden>
-    <div class="hero">
-      <h1>Bijbelavonturen om zelf te spelen</h1>
-      <p>Korte, kleurrijke puzzelspellen die echte bijbelverhalen tot leven brengen voor kinderen van 7 tot 11 jaar. In het Nederlands en Engels.</p>
-      <div class="rainbow"></div>
-    </div>
-
-    <div class="cards">
-      <div class="card">
-        <svg viewBox="0 0 260 120" aria-hidden="true"><rect width="260" height="120" rx="16" fill="#e6f4d8"/><ellipse cx="60" cy="88" rx="18" ry="12" fill="#b9b2a6"/><ellipse cx="100" cy="92" rx="15" ry="10" fill="#cfc8bc"/><ellipse cx="136" cy="88" rx="17" ry="11" fill="#a9a196"/><ellipse cx="172" cy="92" rx="14" ry="10" fill="#c4bdb1"/><ellipse cx="206" cy="88" rx="16" ry="11" fill="#b5ada1"/><circle cx="210" cy="34" r="16" fill="#f5d547"/></svg>
-        <div class="ref">1 Samuël 17</div>
-        <h3>David's Courage</h3>
-        <p>Bescherm de schapen, kies vijf gladde stenen en sta tegenover de reus. God geeft moed als we voor reuzen staan.</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 260 120" aria-hidden="true"><rect width="260" height="120" rx="16" fill="#dff1ff"/><path d="M40 100a90 90 0 0 1 180 0" fill="none" stroke="#e8584b" stroke-width="7"/><path d="M52 100a78 78 0 0 1 156 0" fill="none" stroke="#f5d547" stroke-width="7"/><path d="M64 100a66 66 0 0 1 132 0" fill="none" stroke="#6fbf5a" stroke-width="7"/><path d="M76 100a54 54 0 0 1 108 0" fill="none" stroke="#4aa3df" stroke-width="7"/><path d="M80 96h100l-12 16H92z" fill="#9a6a3a"/><rect x="108" y="80" width="44" height="16" fill="#c08850"/></svg>
-        <div class="ref">Genesis 6–9</div>
-        <h3>Noah's Ark Rescue</h3>
-        <p>Bouw de ark, breng de dieren twee aan twee naar binnen en zie Gods regenboog. God houdt altijd Zijn beloften.</p>
-      </div>
-    </div>
-
-    <section>
-      <h2>Gemaakt voor kinderen en ouders</h2>
-      <ul class="ticks">
-        <li>Geen advertenties, geen aankopen, geen chat</li>
-        <li>Geen accounts en geen persoonsgegevens verzameld</li>
-        <li>Verhalen voorgelezen met vrolijke stemmen</li>
-        <li>Bijbelteksten leren met een woordenspel</li>
-        <li>Vriendelijke hints die laten zien waar je moet tikken</li>
-        <li>Bijbelteksten uit de Statenvertaling en de Berean Standard Bible</li>
-      </ul>
-    </section>
-
-    <div class="note"><strong>Binnenkort in Google Play.</strong> Er komen meer bijbelavonturen aan. Vragen of ideeën? Mail naar <a href="mailto:promisepathkidsgames@gmail.com">promisepathkidsgames@gmail.com</a>.</div>
-  </main>
-
   <footer>
-    <a href="privacy.html" id="fPriv">Privacy policy</a><a href="privacy-nl.html" id="fPrivNl">Privacybeleid</a>
+    <a href="privacy.html" id="fPriv">Privacy policy</a>
     <div>© 2026 Promise Path Kids · the Netherlands</div>
   </footer>
 </div>
-<script>
-(function(){
-  var en=document.getElementById('en'),nl=document.getElementById('nl'),bEn=document.getElementById('bEn'),bNl=document.getElementById('bNl');
-  function set(l){var isNl=l==='nl';en.hidden=isNl;nl.hidden=!isNl;bEn.className=isNl?'':'on';bNl.className=isNl?'on':'';document.documentElement.lang=l;try{localStorage.setItem('ppkLang',l)}catch(e){}}
-  var l='en';try{l=localStorage.getItem('ppkLang')||(/^nl/i.test(navigator.language||'')?'nl':'en')}catch(e){}
-  set(l);bEn.onclick=function(){set('en')};bNl.onclick=function(){set('nl')};
-})();
-</script>
 </body>
 </html>

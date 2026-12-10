@@ -1,0 +1,33 @@
+:root{--ink:#3a2610;--soft:#6b5236;--cream:#fffaf0;--sand:#fff3d6;--gold:#e0a52e;--green:#4f7a2a;--sky:#dff1ff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--sky) 0,#fff7e6 340px,var(--cream) 100%);line-height:1.6;font-size:18px}
+a{color:#8a4b12}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;color:var(--ink)}
+.brand svg{width:40px;height:40px}
+.lang{display:flex;border:2px solid #e6d3ad;border-radius:999px;overflow:hidden;background:#fff}
+.lang button,.lang a{font:inherit;font-size:15px;font-weight:700;border:0;background:none;padding:6px 14px;cursor:pointer;color:var(--ink);text-decoration:none}
+.lang .on{background:var(--green);color:#fff}
+.hero{text-align:center;padding:36px 0 28px}
+.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 14px}
+.hero p{font-size:20px;color:var(--soft);max-width:620px;margin:0 auto}
+.rainbow{height:8px;border-radius:8px;background:linear-gradient(90deg,#e8584b,#f2a03d,#f5d547,#6fbf5a,#4aa3df,#8a6bc4);margin:26px auto 0;max-width:260px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:34px 0}
+.card{background:#fff;border:3px solid #f0dfb8;border-radius:22px;padding:22px}
+.card svg{width:100%;height:120px;display:block;margin-bottom:10px}
+.card h3{margin:0 0 4px;font-size:22px}
+.ref{font-size:14px;font-weight:700;color:#a0702a;text-transform:uppercase;letter-spacing:.04em}
+.card p{margin:8px 0 0;color:var(--soft)}
+section h2{font-size:26px;margin:40px 0 12px}
+ul.ticks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 20px}
+ul.ticks li{padding-left:30px;position:relative}
+ul.ticks li:before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:900}
+.note{background:var(--sand);border-radius:18px;padding:18px 22px;margin:34px 0}
+footer{margin:50px 0 0;padding:24px 0 40px;border-top:2px solid #efe2c6;font-size:15px;color:var(--soft)}
+footer a{margin-right:16px}
+.policy{background:#fff;border:3px solid #f0dfb8;border-radius:22px;padding:26px 28px;margin:10px 0 0}
+.policy h1{font-size:32px;margin:0 0 4px}
+.policy h2{font-size:21px;margin:26px 0 6px}
+.policy .date{color:var(--soft);margin:0 0 18px}
+[hidden]{display:none!important}
